@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DailyFixers Services</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f7ff;
+}
+
+/* Hero Section */
+
+.hero{
+    background:linear-gradient(rgba(98,0,238,0.8),
+    rgba(123,44,255,0.8));
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:18px;
+}
+
+/* Services */
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.section-title h2{
+    font-size:40px;
+    color:#111827;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(98,0,238,0.2);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:25px;
+    text-align:center;
+}
+
+.card-content h3{
+    margin-bottom:10px;
+}
+
+.card-content p{
+    color:gray;
+    margin-bottom:18px;
+}
+
+.btn{
+    background:#6200EE;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+.btn:hover{
+    background:#7b2cff;
+}
+
+.footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+<h1>Professional Home Services</h1>
+<p>Trusted experts for all your home maintenance needs.</p>
+</section>
+
+<div class="container">
+
+<div class="section-title">
+<h2>Select Service</h2>
+</div>
+
+<div class="grid">
+
+    <!-- Plumbing -->
+
+    <div class="card" onclick="selectService('Plumbing')">
+
+        <img src="images/plumbing.jpg" alt="Plumbing">
+
+        <div class="card-content">
+            <h3>Plumbing</h3>
+            <p>Fast and reliable plumbing solutions for your home.</p>
+            <button class="btn">Book Now</button>
+        </div>
+
+    </div>
+
+    <!-- Electrician -->
+
+    <div class="card" onclick="selectService('Electrician')">
+
+        <img src="images/electrician.jpg" alt="Electrician">
+
+        <div class="card-content">
+            <h3>Electrician</h3>
+            <p>Professional electrical repairs and installations.</p>
+            <button class="btn">Book Now</button>
+        </div>
+
+    </div>
+
+    <!-- Cleaning -->
+
+    <div class="card" onclick="selectService('Cleaning')">
+
+        <img src="images/cleaning.jpg" alt="Cleaning">
+
+        <div class="card-content">
+            <h3>Cleaning</h3>
+            <p>Professional home and office cleaning services.</p>
+            <button class="btn">Book Now</button>
+        </div>
+
+    </div>
+
+    <!-- Painting -->
+
+    <div class="card" onclick="selectService('Painting')">
+
+<img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=1200&q=80" alt="Painting">
+        <div class="card-content">
+            <h3>Painting</h3>
+            <p>Interior and exterior painting with premium finishes.</p>
+            <button class="btn">Book Now</button>
+        </div>
+
+    </div>
+
+</div>
+</div>
+
+<div class="footer">
+© 2026 DailyFixers | Smart Service Booking System
+</div>
+
+<script>
+
+function selectService(service){
+
+    window.location.href =
+    "serprov.html?service=" + service;
+
+}
+
+</script>
+</body>
+</html>
